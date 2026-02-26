@@ -1,0 +1,13 @@
+.logo {
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+a.active-link {
+  text-decoration: underline;
+  font-weight: bold;
+}

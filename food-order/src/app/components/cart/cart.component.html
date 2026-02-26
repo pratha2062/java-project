@@ -1,0 +1,8 @@
+<h2>Your Cart</h2>
+<div *ngFor="let item of cart">
+  {{ item.name }} x {{ item.quantity }} = ${{ item.price * item.quantity }}
+  <button (click)="remove(item)">Remove</button>
+</div>
+<h3>Total: ${{ total() }}</h3>
+<button (click)="clear()">Clear Cart</button>
+<a routerLink="/order">Proceed to Order</a>

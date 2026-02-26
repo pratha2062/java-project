@@ -1,0 +1,94 @@
+.menu-hero {
+  text-align: center;
+  margin: 50px 0;
+}
+
+.menu-hero h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.menu-hero p {
+  font-size: 1.2em;
+  color: gray;
+}
+
+.menu-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 30px;
+  padding: 20px;
+}
+
+.menu-card {
+  width: 250px;
+  transition: transform 0.3s;
+  border-radius: 15px;
+}
+
+.menu-card:hover {
+  transform: scale(1.05);
+}
+
+.menu-card img {
+  border-radius: 15px 15px 0 0;
+}
+
+mat-card-content h2 {
+  margin: 10px 0 5px;
+}
+
+mat-card-content h3 {
+  color: #ff5722;
+}
+.menu-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 30px;
+  padding: 20px;
+}
+
+.menu-card {
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 15px;
+  transition: transform 0.3s;
+  overflow: hidden; /* ensures image border-radius works */
+}
+
+.menu-card:hover {
+  transform: scale(1.05);
+}
+
+.menu-card img,
+.menu-card mat-card-image {
+  width: 100%;          /* fill card width */
+  height: 200px;        /* fixed height */
+  object-fit: cover;    /* crop nicely without stretching */
+}
+
+mat-card-content h2 {
+  margin: 10px 0 5px;
+  text-align: center;
+}
+
+mat-card-content h3 {
+  color: #ff5722;
+  text-align: center;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 10px;
+}
+
+.qty {
+  font-size: 1.2em;
+  margin: 0 10px;
+}
